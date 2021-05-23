@@ -7,5 +7,7 @@ RA is a robotics-based company working on a pick and place robot that can pick t
 4. User: Toy store owner
 
 |Questions|Answers|O.F.C's|
-|-------------------------|
-|Will the machine carry structured toys or boxed toys |
+|---------|-------|-------|
+|Will the machine carry structured toys or boxed toys |Boxed toys|O|
+|Maximum cost of machine|3500|C|
+|Machine should be fixed or portable|portable |O|
