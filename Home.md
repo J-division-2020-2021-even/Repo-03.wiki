@@ -1,6 +1,6 @@
-Welcome to the Repo-03 wiki!
+# Welcome to the Repo-03 wiki!
 
-**1. Need statement: Pick and place bot **
+**1. Need statement: Pick and place bot**
 
 **2. Designers: Kiran,Ramita,Ananya,Achyut**
 
