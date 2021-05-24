@@ -8,14 +8,14 @@ RA is a robotics-based company working on a pick and place robot that can pick t
 |Maximum cost of machine|3500|C|
 |Machine should be fixed or portable|portable |O|
 |Should the machine be automatic or manual |automatic|O|
-|What is the maximum weight of the object to be picked|2kgs|C|
+|What is the maximum weight of the object to be picked|500gms|C|
 |Should the machine be battery-powered or electricity|Electricity|O|
 |What other features are expected of the machine|water resistant , should have light|F|
-|What should be dimensions of machine|1.5ft, 1.5ft, 1.5ft|C|
+|What should be dimensions of machine|1.5ftX1.5ftX1.5ft|C|
 |How many objects should the machine be able to pick|one|C|
 |Should there be an indication when the work is complete |there should be a sound indication |F|
-|How fast do you expect the work to get completed|As fast as possible but there shouldn't be any damages|O|
-|Should the task be repetitive|No|F|
+|How fast do you expect the work to get completed|Two toys in a minute|C|
+|What all  functions should be controlled by mobile|All|F|
 
 ## OBJECTIVES
 1. The device will pick and place boxed toys
@@ -29,8 +29,8 @@ Build an automatic pick and place bot to lift boxed toys and transfer them as so
 
 ## CONSTRAINTS
 1. Cost shouldn't exceed 3500
-2. The machine can't pick objects heavier than 2kgs
-3. Dimensions of the machine must be 1.5ft, 1.5ft, 1.5ft
+2. The machine can't pick objects heavier than 500gms
+3. Dimensions of the machine must be 1.5ft X 1.5ft X 1.5ft
 4. The machine can pick only one toy at a time
 
 ### Problem definition version 1.2
