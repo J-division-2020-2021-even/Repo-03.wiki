@@ -6,11 +6,12 @@ RA is a robotics-based company working on a pick and place robot that can pick t
 |---------|-------|-------|
 |Will the machine carry structured toys or boxed toys |Boxed toys|O|
 |Maximum cost of machine|3500|C|
+|Should there be an indicator to show if the machine is on|yes there must be a green LED indication|F|
 |Machine should be fixed or portable|portable |O|
 |Should the machine be automatic or manual |automatic|O|
 |What is the maximum weight of the object to be picked|500gms|C|
-|Should the machine be battery-powered or electricity|Electricity|O|
-|What other features are expected of the machine|water resistant , should have light|F|
+|Should the machine be battery-powered or electricity|Battery|O|
+|How should the machine be operated|Mobile operated|F|
 |What should be dimensions of machine|1.5ftX1.5ftX1.5ft|C|
 |How many objects should the machine be able to pick|one|C|
 |Should there be an indication when the work is complete |there should be a sound indication |F|
