@@ -21,27 +21,27 @@ RA is a robotics-based company working on a pick and place robot that can pick t
 1. The device will pick and place boxed toys
 2. The device should be portable
 3. The device should be automatic
-4. The device should be powered by electricity
-5. The device should complete its work as soon as possible
+4. The device should be Battery powered
 
 ### Problem definition version 1.1
-Build an automatic pick and place bot to lift boxed toys and transfer them as soon as possible. The device must be powered by electricity and portable.
+Build an automatic pick and place bot to lift boxed toys and transfer them. The device must be battery powered and portable.
 
 ## CONSTRAINTS
 1. Cost shouldn't exceed 3500
 2. The machine can't pick objects heavier than 500gms
 3. Dimensions of the machine must be 1.5ft X 1.5ft X 1.5ft
 4. The machine can pick only one toy at a time
+5. The machine should pick and place two toys in a minute
 
 ### Problem definition version 1.2
-Build an automatic portable pick and place bot to lift boxed toys and transfer them as soon as possible. The device cost mustn't exceed RS.3500 and must be powered by electricity. The machine can pick and place only one toy at a time which does not exceed 2kgs weight. Dimensions of the machine are 1.5ftX 1.5ftX1.5ft. 
+Build an automatic portable pick and place bot which can lift two boxed toys and transfer them in one minute individually. The device cost mustn't exceed RS.3500 and must be battery powered. The machine can pick and place only one toy at a time which does not exceed 500gms weight. Dimensions of the machine are 1.5ftX 1.5ftX1.5ft. 
 
 ## FUNCTIONS
 1. Read user input
-2. Pick up boxed toys and place them according to the requirement 
+2. There must be a green LED indicator to show if the machine is on 
 3. There should be a sound indication on completion of the task 
-4. The task shouldn't be repetitive  
-5. The bot must be water-resistant and should have a light
+4. The machine must be mobile operated
+5. All  functions should be controlled by mobile
 
 ### Problem definition version 1.3
-Build an automatic portable pick and place bot which acts according to user input to lift boxed toys and transfer them as soon as possible. The device cost mustn't exceed RS.3500 and must be powered by electricity. The machine can pick and place only one toy at a time which does not exceed 2kgs weight. Dimensions of the machine are 1.5ftX 1.5ftX1.5ft.There should be a sound indication on completion of the task and the machine must be water-resistant. Provision for light must also be available 
+Build an automatic mobile operated portable pick and place bot which acts according to user input to lift two boxed toys and transfer them in one minute individually. The device cost mustn't exceed RS.3500 and must be battery powered. The machine can pick and place only one toy at a time which does not exceed 500gms weight. There must be a green LED indicator to show if the machine is on and there must also be a sound indication on completion of the task. Dimensions of the machine are 1.5ftX 1.5ftX1.5ft. All functions of the machine should be controlled by mobile.
