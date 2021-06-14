@@ -14,4 +14,17 @@ Table 1:List of all identified functions
 |10|Pick and place toy boxes|
 |11|User input|
 
+## 2.2 Function tree
+![Function chart](https://user-images.githubusercontent.com/83584861/121929839-48173600-cd5f-11eb-8268-01f806550f54.jpg)
+
+## 2.3 Functional Clustring
+
+
+## 2.4Sub System identified
+
+
+## 2.5 Morphological chart
 ![Mophological chart](https://user-images.githubusercontent.com/83584861/121929546-f078ca80-cd5e-11eb-9b47-ab0415a9e750.jpg)
+
+## 2.6 Conceptual design
+### 2.6.1 concept one
