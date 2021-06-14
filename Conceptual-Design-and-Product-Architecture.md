@@ -13,3 +13,5 @@ Table 1:List of all identified functions
 |9|Indicate when work is complete|
 |10|Pick and place toy boxes|
 |11|User input|
+
+![Mophological chart](https://user-images.githubusercontent.com/83584861/121929546-f078ca80-cd5e-11eb-9b47-ab0415a9e750.jpg)
