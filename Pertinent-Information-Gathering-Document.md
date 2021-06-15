@@ -3,7 +3,7 @@ A pick and place machine is used to pick up objects or systems and place them in
 according to user command. They are used for high speed, high precision placing compared to manual work performed by people. 
 
 ![Fig 1](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
-Fig 1:    source: https://en.wikipedia.org/wiki/Pick-and-place_machine
+Fig 1
 
 
 Moreover PICK AND PLACE  machine has wide area of applications in the field of education, exploration and electrical mobility etc.
@@ -22,11 +22,7 @@ Objective of the most popular PICK AND PLACE MULTI-AXIS Robotic ARM is to basica
 
 ![](https://i1.wp.com/microcontrollerslab.com/wp-content/uploads/2016/07/PICK-AND-PLACE-MULTI-AXIS-Robotic-ARM-circuit-diagram.jpg?w=448&ssl=1)
 
-Fig 2 :  PICK AND PLACE MULTI-AXIS Robotic ARM
-                      Jul 28 ,2016
-                     PICK AND PLACE MULTI-AXIS Robotic ARM
-                     https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-         arduino/
-
+Fig 2 
 The tasks are mentioned below
 * To sort different coloured objects using colour sensor.
 * Program Arduino 2560 using Arduino software
@@ -58,10 +54,7 @@ According to the seller, Product Specification are:
 |Working Pressure|0.49 Mpa|
 ![](https://4.imimg.com/data4/WT/XE/MY-2713106/automatic-pick-and-place-500x500.jpg)
 
-Fig 3 : Automatic Pneumatic Pick And Place Machine, 10-15 kW
-                            TRIZ Systems
-                             Automatic Pneumatic Pick And Place Machine, 10-15 kW
-                             https://www.indiamart.com/proddetail/pneumatic-pick-and-place-machine-13901645455.html
+Fig 3 
 ## Working of a Basic Pick N Place Robot:
 The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the line-ar and rotational movement of the body and Degrees of movement imply the number of axis the body can move.
 
@@ -94,10 +87,7 @@ A simple pick and place robot can be controlled by controlling the movement of i
 
 ![](https://imgaz.staticbg.com/images/oaupload/banggood/images/08/67/ccc6be3a-975a-3f7c-2421-70f927f1e649.jpg.webp)
 
-Fig 4 :  Servo motor:
-    Digital Metal Gear Servo
-   Source:  https://www.banggood.in/MG996R-Digital-Metal-Gear-Servo-For-Robot-ZOHD-Volantex-Airplane-RC-Helicopter-Car-Boat-Model-p-78320.html?akmClientCountry=IN&p=4N130123074053201807&utm_campaign=23074053&utm_content=3312&cur_warehouse=CN
-Cost: ₹507.44
+Fig 4 
 
 
 ### 2]3D printer:
@@ -105,10 +95,7 @@ Here we use a 3D printer to print arms, joints and base of our machine using  PL
 
 ![](https://images-na.ssl-images-amazon.com/images/I/41mxNOIlqSL.jpg)
 
-Fig 5 : 3D printer:
-    WOL3D UPGRADED Creality Ender 3 DIY 3D Printer
-   Source:  https://www.amazon.in/WOL-3D-Creality-Assemble-Premium/dp/B07D218NX3/ref=pd_sbs_2?pd_rd_w=hY4oa&pf_rd_p=18688541-e961-44b9-b86a-bd9b8fa83027&pf_rd_r=JQ58A6BTW5TEXSYVDZKJ&pd_rd_r=20e9c6e6-f224-44a1-ad3d-e18faba6fc04&pd_rd_wg=Avauk&pd_rd_i=B07D218NX3&psc=1
-Cost: ₹12,749
+Fig 5 
 
 ### 3]Arduino Starter Kit:
 Arduino is the an  open-source hardware platform  that provides unlimited possibilities that can be achieved using microcontroller-based products. Therefore, Arduino starter kit is a per-fect way to dive into electronics and programming as you get all the essential components in a single package which is required to start working with Arduino.
@@ -152,33 +139,33 @@ Cost: ₹5,129.83
 1] Fig1 
     source: https://en.wikipedia.org/wiki/Pick-and-place_machine
 
-2]Author of web page (if available). (Date of publication). Title of web page. Re-trieved from URL (web address).
+Author of web page (if available). (Date of publication). Title of web page. Re-trieved from URL (web address).
 
-Example 1: PICK AND PLACE MULTI-AXIS Robotic ARM
+2] Fig 2: PICK AND PLACE MULTI-AXIS Robotic ARM
                       Jul 28 ,2016
                      PICK AND PLACE MULTI-AXIS Robotic ARM
                      https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-         arduino/
 
-Example 2:DIY Arduino Robot Arm with Smartphone Control Design
+3]Example 2:DIY Arduino Robot Arm with Smartphone Control Design
                     Sep 11, 2018
                          DIY Arduino Robot Arm with Smartphone Control
                     https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/
 
-Example 3:Automatic Pneumatic Pick And Place Machine, 10-15 kW
+4]Fig 3:Automatic Pneumatic Pick And Place Machine, 10-15 kW
                             TRIZ Systems
                              Automatic Pneumatic Pick And Place Machine, 10-15 kW
                              https://www.indiamart.com/proddetail/pneumatic-pick-and-place-machine-13901645455.html
-Example 4:Basic pick N place robot
+5]Example 4:Basic pick N place robot
                     Jan 18,2018
                     Basic pick N place robot
                     https://www.elprocus.com/pick-n-place-robot/
 ### Required Tools
-1]Servo motor:
+6]Fig 4:
     Digital Metal Gear Servo
    Source:  https://www.banggood.in/MG996R-Digital-Metal-Gear-Servo-For-Robot-ZOHD-Volantex-Airplane-RC-Helicopter-Car-Boat-Model-p-78320.html?akmClientCountry=IN&p=4N130123074053201807&utm_campaign=23074053&utm_content=3312&cur_warehouse=CN
 Cost: ₹507.44
 
-2]3D printer:
+2]Fig 5:
     WOL3D UPGRADED Creality Ender 3 DIY 3D Printer
    Source:  https://www.amazon.in/WOL-3D-Creality-Assemble-Premium/dp/B07D218NX3/ref=pd_sbs_2?pd_rd_w=hY4oa&pf_rd_p=18688541-e961-44b9-b86a-bd9b8fa83027&pf_rd_r=JQ58A6BTW5TEXSYVDZKJ&pd_rd_r=20e9c6e6-f224-44a1-ad3d-e18faba6fc04&pd_rd_wg=Avauk&pd_rd_i=B07D218NX3&psc=1
 Cost: ₹12,749
