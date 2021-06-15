@@ -2,8 +2,14 @@
 
 **1. Need statement: Pick and place bot**
 
-**2. Designers: Kiran,Ramita,Ananya,Achyut**
+**2. Designers:**
+|Name|Roll number|
+|----|-----------|
+|Kiran|1018|
+|Ramita|1016|
+|Ananya|1026|
+|Achyut|1019|
 
-**3. Client: Radhika Amashi**
+**3. Project in charge : Radhika Amashi**
 
 **4. User: Toy store owner**
