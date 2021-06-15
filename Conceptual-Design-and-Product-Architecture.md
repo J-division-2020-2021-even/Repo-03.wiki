@@ -18,13 +18,25 @@ Table 1:List of all identified functions
 ![Function chart](https://user-images.githubusercontent.com/83584861/121929839-48173600-cd5f-11eb-8268-01f806550f54.jpg)
 
 ## 2.3 Functional Clustring
-
+![Functional Clustering](https://user-images.githubusercontent.com/83584861/121997942-c0661180-cdc8-11eb-9327-0c8885a68f71.jpg)
 
 ## 2.4Sub System identified
-
+1. Toy handling
+2. Control unit
+3. Indication unit
 
 ## 2.5 Morphological chart
 ![Mophological chart](https://user-images.githubusercontent.com/83584861/121929546-f078ca80-cd5e-11eb-9b47-ab0415a9e750.jpg)
 
 ## 2.6 Conceptual design
-### 2.6.1 concept one
+### 2.6.1 Concept one
+![Concept 1](https://user-images.githubusercontent.com/83584861/121997981-ceb42d80-cdc8-11eb-98dc-d0b96db97ac1.jpg)
+
+### 2.6.2 Concept two
+![Concept 2](https://user-images.githubusercontent.com/83584861/121998003-d4aa0e80-cdc8-11eb-8fde-2e2dca6cdddc.jpg)
+
+### 2.6.3 Concept three
+![Concept 3](https://user-images.githubusercontent.com/83584861/121998021-da9fef80-cdc8-11eb-8e8c-e257e6a59d2a.jpg)
+
+### 2.6.4 Concept four
+![Concept 4](https://user-images.githubusercontent.com/83584861/121998047-e1c6fd80-cdc8-11eb-8828-269c16cddd01.jpg)
