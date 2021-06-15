@@ -27,6 +27,8 @@ Table 1:List of all identified functions
 
 ## 2.5 Morphological chart
 ![Mophological chart](https://user-images.githubusercontent.com/83584861/121929546-f078ca80-cd5e-11eb-9b47-ab0415a9e750.jpg)
+![](https://user-images.githubusercontent.com/83584861/122023468-35dfdb00-cde5-11eb-937f-10da39f2204a.jpg)
+
 
 ## 2.6 Conceptual design
 ### 2.6.1 Concept one
