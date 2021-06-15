@@ -3,6 +3,7 @@ A pick and place machine is used to pick up objects or systems and place them in
 according to user command. They are used for high speed, high precision placing compared to manual work performed by people. 
 
 ![Fig 1](https://upload.wikimedia.org/wikipedia/commons/8/89/Pick_and_place_internals_of_surface_mount_machine.JPG)
+fig 1.1
 Moreover PICK AND PLACE  machine has wide area of applications in the field of education, exploration and electrical mobility etc.
 ### Pick and place machine applications are 
 * Hazardous Environments:
