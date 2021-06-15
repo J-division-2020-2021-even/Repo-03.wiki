@@ -142,6 +142,12 @@ Arduino is the an  open-source hardware platform  that provides unlimited possib
 * 	Transparent gels (red, green, blue)
 * 	40 pin male header strip
 * 	Resistors (20 x 220Ω, 5 x 560Ω, 5 x 1KΩ, 5 x 4.7Ω, 10 x 10KΩ, 5 x 1MΩ, 5 x 10MΩ)
+
+Components starter kit:
+    Arduino Starter Kit
+    Source:https://www.arrow.com/en/products/k000007/arduino-corporation?gclid=CjwKCAjwhYOFBhBkEiwASF3KGRnvauBkY0FaFI481-3eXQWSVF-TJwZuY2fJ_7gsGEcy9WXJanVqtRoCu94QAvD_BwE
+Cost: ₹5,129.83
+
 ## References:
 1] Fig1 
     source: https://en.wikipedia.org/wiki/Pick-and-place_machine
